@@ -162,3 +162,7 @@ See [`BRANCHING.md`](BRANCHING.md) for the recommended `main` / `develop` workfl
 ## Important scope note
 
 The assignment PDF also mentions frontend pages and live frontend/backend deployment links. This deliverable intentionally implements the backend only, as requested for the current milestone. Add the frontend and deployment URLs when those parts are completed.
+
+## Live deployment
+
+Backend live URL: https://document-access-control-app.onrender.com
