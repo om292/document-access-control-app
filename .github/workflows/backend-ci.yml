@@ -28,4 +28,4 @@ jobs:
           cache: maven
           cache-dependency-path: document-access-control-api-backend/pom.xml
       - name: Verify
-        run: ./mvnw --batch-mode --no-transfer-progress clean verify
+        run: bash ./mvnw --batch-mode --no-transfer-progress clean verify
