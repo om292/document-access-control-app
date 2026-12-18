@@ -264,7 +264,7 @@ The default local backend address is `http://localhost:8080`.
 
 When the backend is running:
 
-- Swagger UI: `http://localhost:8080/swagger-ui.html`
+- Swagger UI: `http://localhost:8080/swagger-ui/index.html` (the `/swagger-ui.html` alias may redirect)
 - OpenAPI JSON: `http://localhost:8080/v3/api-docs`
 
 For the deployed backend, replace `localhost:8080` with the Render service hostname.
@@ -275,7 +275,8 @@ The backend is deployed as a Render Web Service and connects to MongoDB Atlas.
 
 - Backend repository: https://github.com/om292/document-access-control-app
 - Render service: https://document-access-control-app.onrender.com
-- Swagger UI: https://document-access-control-app.onrender.com/swagger-ui.html
+- Swagger UI: https://document-access-control-app.onrender.com/swagger-ui/index.html
+- Compatibility URL supplied in the evaluation mail: https://document-access-control-app.onrender.com/swagger-ui.html
 
 Configure the production environment variables in Render. In particular, set `MONGODB_URI`, a strong `JWT_SECRET`, `COOKIE_SECURE=true`, an appropriate `COOKIE_SAME_SITE` value, and `CORS_ALLOWED_ORIGIN` to the deployed frontend origin.
 
@@ -292,8 +293,14 @@ Render free instances may spin down after inactivity, so the first request after
 - Document deactivation makes the document inactive.
 - Secrets and credentials must be supplied through environment variables and must not be committed to Git.
 
-## 12. Frontend
+## 12. Frontend and submission links
 
 The frontend is maintained separately in the repository `document-access-control-app-frontend`, in the project folder `document-access-control-frontend`.
 
-The frontend should call this backend API using the deployed backend base URL and include cookies/credentials and CSRF headers as required by the authentication configuration.
+- Frontend GitHub repository: https://github.com/om292/document-access-control-app-frontend
+- Frontend live URL: https://document-access-control-app-fronten.vercel.app
+- Backend GitHub repository: https://github.com/om292/document-access-control-app
+- Backend live URL: https://document-access-control-app.onrender.com
+- Backend Swagger UI: https://document-access-control-app.onrender.com/swagger-ui/index.html
+
+The frontend calls this backend API using the deployed backend base URL and includes cookies/credentials and CSRF headers as required by the authentication configuration. These are the project URLs to enter in the trainer's submission form; updating this README does not submit that form automatically.
